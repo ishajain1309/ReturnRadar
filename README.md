@@ -99,9 +99,6 @@ Receive Timely Notifications
        ↓
 Take Action Before Deadline
 ```
-
----
-
 ## 🛠️ Tech Stack
 
 ### Frontend
@@ -169,8 +166,6 @@ npm run dev
 
 Open the local URL provided by Vite in your browser.
 
----
-
 ## 🌟 Future Scope
 
 ReturnRadar can be extended with:
@@ -189,7 +184,12 @@ ReturnRadar can be extended with:
 ## 🏆 Hackathon Vision
 
 ReturnRadar aims to make **post-purchase management as effortless as online shopping itself.**
+# ReturnRadar
+A smart purchase tracking platform that helps users track return deadlines and warranty periods.
 
+## 🚀 Live Demo
+
+👉 https://return-radar-zeta.vercel.app
 Our vision is to build a system where users don't have to remember return policies, warranty periods, or important purchase dates — **ReturnRadar remembers them for you.**
 
 ### 🚀 ReturnRadar
